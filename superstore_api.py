@@ -1,6 +1,6 @@
 """
 Filename: superstore_api.py
-Author: Mahitha Gudipaty and Bavishya Bachu
+Author: Mahitha Gudipaty
 
 Description:
 Loads and prepares the Superstore dataset for interactive filtering.

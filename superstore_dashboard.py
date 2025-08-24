@@ -1,6 +1,6 @@
 """
 Filename: superstore_dashboard.py
-Author: Mahitha Gudipaty and Bavishya Bachu
+Author: Mahitha Gudipaty
 
 Description:
 Creates a Holoviz Panel dashboard to explore Superstore sales data.
